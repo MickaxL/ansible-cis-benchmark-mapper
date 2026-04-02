@@ -1,0 +1,1 @@
+# ansible-cis-benchmark-mapper
